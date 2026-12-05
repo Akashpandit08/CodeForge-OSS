@@ -1,0 +1,44 @@
+{
+  "name": "codeforge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CodeForge by Omneaxa â€” Multi-language static code intelligence, MCP server generation, testing, and enterprise runtime platform",
+  "author": "Omneaxa",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/omneaxa/codeforge#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/omneaxa/codeforge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/omneaxa/codeforge/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "build": "pnpm -r --filter \"./packages/*\" --filter \"./packages/parsers/*\" --filter \"./apps/*\" build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "pnpm -r --filter \"./packages/*\" --filter \"./packages/parsers/*\" --filter \"./apps/*\" typecheck",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,json,md,yaml,yml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,mjs,json,md,yaml,yml}\"",
+    "clean": "pnpm -r exec rm -rf dist",
+    "export:oss": "node scripts/export-oss.mjs",
+    "sync:public-branch": "node scripts/sync-public-branch.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@types/node": "^22.13.10",
+    "eslint": "^9.22.0",
+    "pg-mem": "^3.0.14",
+    "prettier": "^3.5.3",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1",
+    "vitest": "^3.0.9"
+  }
+}

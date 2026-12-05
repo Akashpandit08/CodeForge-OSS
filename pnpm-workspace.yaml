@@ -1,0 +1,11 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+  - "packages/parsers/*"
+
+allowBuilds:
+  esbuild: true
+  tree-sitter-python: false
+
+overrides:
+  rollup: "npm:@rollup/wasm-node@^4.34.0"

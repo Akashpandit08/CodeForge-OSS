@@ -1,0 +1,30 @@
+{
+  "name": "@codeforge/runtime",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Local stdio and hosted streamable_http MCP runtime interfaces and secret redaction",
+  "license": "Apache-2.0",
+  "keywords": ["codeforge", "mcp", "runtime", "stdio", "security"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": ["dist"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@codeforge/shared": "workspace:*",
+    "zod": "^3.24.2"
+  }
+}

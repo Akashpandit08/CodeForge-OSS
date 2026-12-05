@@ -1,0 +1,31 @@
+{
+  "name": "@codeforge/mcp-client",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Reusable MCP client supporting stdio and streamable_http transports with Ajv validation and secret redaction",
+  "license": "MIT",
+  "keywords": ["codeforge", "mcp", "mcp-client", "stdio", "streamable-http"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": ["dist"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@codeforge/shared": "workspace:*",
+    "@modelcontextprotocol/client": "2.4.0",
+    "ajv": "8.20.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@codeforge/intelligence",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Deterministic call-graph, database, auth, side-effect, and risk intelligence engine",
+  "license": "Apache-2.0",
+  "keywords": ["codeforge", "code-intelligence", "call-graph", "risk-analysis"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": ["dist"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@codeforge/shared": "workspace:*"
+  }
+}

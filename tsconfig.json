@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.base.json",
+  "files": [],
+  "references": [
+    { "path": "packages/shared" },
+    { "path": "packages/ai-engine" },
+    { "path": "packages/mcp-generator" },
+    { "path": "packages/intelligence" },
+    { "path": "packages/manifest" },
+    { "path": "packages/parsers/typescript" },
+    { "path": "packages/parsers/python" },
+    { "path": "packages/framework-detectors" },
+    { "path": "packages/scanner" },
+    { "path": "packages/core" },
+    { "path": "packages/testing" },
+    { "path": "apps/cli" }
+  ]
+}

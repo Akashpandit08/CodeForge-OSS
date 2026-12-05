@@ -1,0 +1,39 @@
+{
+  "name": "@codeforge/cli",
+  "version": "0.1.0",
+  "private": false,
+  "description": "CodeForge CLI for code scanning, intelligence, MCP server generation, testing, and serving",
+  "license": "Apache-2.0",
+  "keywords": ["codeforge", "cli", "mcp", "typescript", "python"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "codeforge": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@codeforge/ai-engine": "workspace:*",
+    "@codeforge/core": "workspace:*",
+    "@codeforge/manifest": "workspace:*",
+    "@codeforge/mcp-generator": "workspace:*",
+    "@codeforge/runtime": "workspace:*",
+    "@codeforge/shared": "workspace:*",
+    "@codeforge/testing": "workspace:*",
+    "commander": "^13.1.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "@codeforge/parser-python",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Tree-sitter WASM Python AST parser for CodeForge",
+  "license": "Apache-2.0",
+  "keywords": ["codeforge", "python", "tree-sitter", "ast", "parser"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": ["dist"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@codeforge/shared": "workspace:*",
+    "tree-sitter-python": "^0.25.0",
+    "web-tree-sitter": "^0.25.3"
+  }
+}

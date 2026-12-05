@@ -1,0 +1,35 @@
+{
+  "name": "@codeforge/testing",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Offline schema, mocked adapter, and end-to-end testing engine for CodeForge MCP servers",
+  "license": "Apache-2.0",
+  "keywords": ["codeforge", "mcp", "testing", "json-schema", "e2e"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": ["dist"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@codeforge/ai-engine": "workspace:*",
+    "@codeforge/core": "workspace:*",
+    "@codeforge/manifest": "workspace:*",
+    "@codeforge/mcp-generator": "workspace:*",
+    "@codeforge/shared": "workspace:*",
+    "ajv": "8.20.0",
+    "zod": "^3.24.2"
+  }
+}

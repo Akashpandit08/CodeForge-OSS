@@ -1,0 +1,44 @@
+{
+  "name": "@codeforge/ai-engine",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Bounded semantic AI analysis, description generation, and Draft 2020-12 schema suggester",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codeforge",
+    "ai",
+    "semantic-analysis",
+    "json-schema"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock": "^3.1183.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.1183.0",
+    "@aws-sdk/credential-providers": "^3.1183.0",
+    "@codeforge/intelligence": "workspace:*",
+    "@codeforge/manifest": "workspace:*",
+    "@codeforge/shared": "workspace:*",
+    "@napi-rs/keyring": "^2.1.2",
+    "google-auth-library": "^11.3.4",
+    "zod": "^3.24.2"
+  }
+}

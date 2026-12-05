@@ -1,0 +1,35 @@
+{
+  "name": "@codeforge/mcp-generator",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Policy-gated MCP blueprint planner and standalone TypeScript/Python MCP server generator",
+  "license": "Apache-2.0",
+  "keywords": ["codeforge", "mcp", "model-context-protocol", "codegen"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": ["dist"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@codeforge/ai-engine": "workspace:*",
+    "@codeforge/intelligence": "workspace:*",
+    "@codeforge/manifest": "workspace:*",
+    "@codeforge/shared": "workspace:*",
+    "@modelcontextprotocol/server": "2.4.0",
+    "ajv": "8.20.0",
+    "zod": "^3.24.2"
+  }
+}

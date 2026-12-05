@@ -1,0 +1,41 @@
+{
+  "name": "@codeforge/core",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Core orchestration engine for CodeForge scan, analyze, generate, and info workflows",
+  "license": "Apache-2.0",
+  "keywords": ["codeforge", "core", "code-intelligence", "mcp"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": ["dist"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@codeforge/ai-engine": "workspace:*",
+    "@codeforge/framework-detectors": "workspace:*",
+    "@codeforge/intelligence": "workspace:*",
+    "@codeforge/manifest": "workspace:*",
+    "@codeforge/mcp-generator": "workspace:*",
+    "@codeforge/parser-csharp": "workspace:*",
+    "@codeforge/parser-go": "workspace:*",
+    "@codeforge/parser-java": "workspace:*",
+    "@codeforge/parser-python": "workspace:*",
+    "@codeforge/parser-rust": "workspace:*",
+    "@codeforge/parser-typescript": "workspace:*",
+    "@codeforge/scanner": "workspace:*",
+    "@codeforge/shared": "workspace:*"
+  }
+}

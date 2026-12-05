@@ -1,0 +1,31 @@
+{
+  "name": "@codeforge/manifest",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Zod-validated CodeForge project manifest schema, builder, and I/O",
+  "license": "Apache-2.0",
+  "keywords": ["codeforge", "manifest", "zod", "schema"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": ["dist"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@codeforge/intelligence": "workspace:*",
+    "@codeforge/shared": "workspace:*",
+    "zod": "^3.24.2"
+  }
+}
