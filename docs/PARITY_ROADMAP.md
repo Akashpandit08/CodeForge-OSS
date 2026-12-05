@@ -17,10 +17,10 @@ Status definitions:
 
 | Feature | Status | Current Implementation & Notes |
 | :--- | :--- | :--- |
-| TypeScript AST Parser | Complete and verified | `@codeforge/parser-typescript` using TypeScript Compiler API (`ts`, `tsx`, `mts`, `cts`). |
-| Python AST Parser | Complete and verified | `@codeforge/parser-python` using `web-tree-sitter` + `tree-sitter-python` WASM. |
-| Go, Java, Rust, C# Parsers | Complete and verified | `@codeforge/parser-go`, `@codeforge/parser-java`, `@codeforge/parser-rust`, `@codeforge/parser-csharp` registered in `ParserRegistry` and `ProjectScanner`. |
-| Framework Detection | Complete and verified | `@codeforge/framework-detectors` (NestJS, Express, Fastify, FastAPI, Flask, Django). |
+| TypeScript AST Parser | Complete and verified | `@omneaxa/parser-typescript` using TypeScript Compiler API (`ts`, `tsx`, `mts`, `cts`). |
+| Python AST Parser | Complete and verified | `@omneaxa/parser-python` using `web-tree-sitter` + `tree-sitter-python` WASM. |
+| Go, Java, Rust, C# Parsers | Complete and verified | `@omneaxa/parser-go`, `@omneaxa/parser-java`, `@omneaxa/parser-rust`, `@omneaxa/parser-csharp` registered in `ParserRegistry` and `ProjectScanner`. |
+| Framework Detection | Complete and verified | `@omneaxa/framework-detectors` (NestJS, Express, Fastify, FastAPI, Flask, Django). |
 | Path Traversal & Symlink Safety | Complete and verified | `ProjectScanner` enforces `realpath` containment, ignores `.git`/`node_modules`/sensitive files, and enforces file size limits. |
 | Incremental Scan (`--discover`, `--resume`, `--max-time`, surface cache) | Not implemented | `ProjectScanner` performs full discovery per run; AI analysis has `AnalysisCache`, but file-level incremental surface caching, `--discover`, `--resume`, and `--max-time` are not yet implemented (Milestone 4). |
 
@@ -28,7 +28,7 @@ Status definitions:
 
 | Feature | Status | Current Implementation & Notes |
 | :--- | :--- | :--- |
-| `mock`, `openai`, `anthropic` Providers | Complete and verified | Implemented in `@codeforge/ai-engine` with retries, timeouts, secret redaction, and unit tests. |
+| `mock`, `openai`, `anthropic` Providers | Complete and verified | Implemented in `@omneaxa/ai-engine` with retries, timeouts, secret redaction, and unit tests. |
 | `ollama`, `groq`, `xai`, `openrouter`, `openai-compatible` Providers | Complete and verified | Implemented via `OpenAIProvider` + `provider.registry.ts`; local `ollama` / local `openai-compatible` allowed without `--allow-network-upload`. Tested with unit tests; live endpoints are not called in offline tests. |
 | Amazon Bedrock Provider | Not implemented | AWS Converse API, AWS credential chain, region resolution, and normalized error/retry/streaming handling planned for Milestone 1. |
 | Google Vertex AI Provider | Not implemented | Vertex AI REST/Anthropic-on-Vertex/Gemini endpoint, GCP ADC/service-account auth, project/region config planned for Milestone 1. |
@@ -39,12 +39,12 @@ Status definitions:
 
 | Feature | Status | Current Implementation & Notes |
 | :--- | :--- | :--- |
-| TypeScript MCP Server Generation | Complete and verified | `@codeforge/mcp-generator` emits runnable TypeScript MCP servers (`stdio` and Streamable HTTP), Zod/Ajv schemas, HTTP & direct TS/Python adapters, and security gates. |
-| Risk Assessment & Approval Gates | Complete and verified | `@codeforge/intelligence` + `tool-approval-gate.ts` block `critical`/`unknown` tools and gate `high`-risk tools behind `--include-high-risk`. |
+| TypeScript MCP Server Generation | Complete and verified | `@omneaxa/mcp-generator` emits runnable TypeScript MCP servers (`stdio` and Streamable HTTP), Zod/Ajv schemas, HTTP & direct TS/Python adapters, and security gates. |
+| Risk Assessment & Approval Gates | Complete and verified | `@omneaxa/intelligence` + `tool-approval-gate.ts` block `critical`/`unknown` tools and gate `high`-risk tools behind `--include-high-risk`. |
 | Interactive Endpoint Selection (`--auto`, `--endpoints`, `--all-endpoints`) | Not implemented | `codeforge generate` currently runs non-interactively over all eligible candidates; interactive picker and endpoint filters planned for Milestone 3. |
 | Natural-Language Tool Composition (`--custom --query`) | Not implemented | Planned for Milestone 3 with security/approval gates preserved. |
 | Python MCP Server Generation | Partially implemented | `python-emitter.ts` generates Python adapter bridge helpers for TS MCP servers, not standalone Python MCP servers (`*_server.py`). Evaluation & optional standalone Python server generation planned in Milestone 6. |
-| Automated Schema & Adapter Testing | Complete and verified | `@codeforge/testing` runs Draft 2020-12 Ajv schema tests and HTTP/TS/Python adapter E2E tests via `codeforge test`. |
+| Automated Schema & Adapter Testing | Complete and verified | `@omneaxa/testing` runs Draft 2020-12 Ajv schema tests and HTTP/TS/Python adapter E2E tests via `codeforge test`. |
 
 ### 1.4 Configuration, Key Lifecycle & CLI Utilities
 
@@ -59,16 +59,16 @@ Status definitions:
 
 | Feature | Status | Current Implementation & Notes |
 | :--- | :--- | :--- |
-| Local & Hosted MCP Runtime | Complete and verified | `@codeforge/runtime` supports `stdio` and HTTP transports, timeout/concurrency limits, and secret redaction. |
+| Local & Hosted MCP Runtime | Complete and verified | `@omneaxa/runtime` supports `stdio` and HTTP transports, timeout/concurrency limits, and secret redaction. |
 | Dashboard Web UI & Control Plane API | Complete and verified | `apps/dashboard-web` (React + Vite, CodeForge by Omneaxa light theme) and `apps/dashboard-api` verified with E2E tests. |
-| Enterprise Security (OIDC/JWT, RBAC, `cf_live_` Keys, Revocation, AES-256-GCM Secrets, Audit Log) | Complete and verified | Implemented and regression-tested in `@codeforge/hosting` and `tests/enterprise-e2e-audit.test.ts`. |
+| Enterprise Security (OIDC/JWT, RBAC, `cf_live_` Keys, Revocation, AES-256-GCM Secrets, Audit Log) | Complete and verified | Implemented and regression-tested in `@omneaxa/hosting` and `tests/enterprise-e2e-audit.test.ts`. |
 | Production Cloud Deployment (DB, Redis, Live IdP, KMS/HSM, TLS, Live Docker) | External infrastructure required | Code and Docker builder abstractions are verified locally; live cloud deployment requires external infrastructure. |
 
 ### 1.6 Distribution & Release Readiness
 
 | Feature | Status | Current Implementation & Notes |
 | :--- | :--- | :--- |
-| Package Boundaries, Metadata & Tarball Verification | Complete and verified | All 13 core/parser/runtime/CLI packages verified via `pnpm pack` and isolated consumer tests (note: 4 new parser packages `@codeforge/parser-{go,java,rust,csharp}` will be included in Milestone 7 tarball verification). |
+| Package Boundaries, Metadata & Tarball Verification | Complete and verified | All 13 core/parser/runtime/CLI packages verified via `pnpm pack` and isolated consumer tests (note: 4 new parser packages `@omneaxa/parser-{go,java,rust,csharp}` will be included in Milestone 7 tarball verification). |
 | CI & `release-please` + Provenance Publish Workflow | Complete and verified | `.github/workflows/ci.yml` and `.github/workflows/release-please.yml` configured. |
 | npm Registry Publish & GitHub Push | External infrastructure required | Requires user-owned GitHub remote (`omneaxa/codeforge`) and `NPM_TOKEN` / trusted publishing setup. |
 

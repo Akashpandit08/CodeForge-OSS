@@ -64,10 +64,10 @@ After `pnpm build`, start the Dashboard API and Web UI in two terminals:
 
 ```bash
 # Terminal 1: Dashboard API dev runner (http://127.0.0.1:4310)
-pnpm --filter @codeforge/dashboard-api dev
+pnpm --filter @omneaxa/dashboard-api dev
 
 # Terminal 2: Dashboard Web UI (http://127.0.0.1:5173)
-pnpm --filter @codeforge/dashboard-web dev
+pnpm --filter @omneaxa/dashboard-web dev
 ```
 
 ## Common Installation Problems
@@ -75,6 +75,6 @@ pnpm --filter @codeforge/dashboard-web dev
 1. **`ERR_PNPM_IGNORED_BUILDS` on `tree-sitter-python@0.25.0`**:
    - CodeForge's root `pnpm-workspace.yaml` sets `allowBuilds: { tree-sitter-python: false }` because `web-tree-sitter` WASM parsing does not require native compilation. Keep this setting if installing in a `pnpm` v11 workspace.
 2. **`dist/index.js` or `dist/dev-runner.js` not found**:
-   - Run `pnpm build` before invoking `node apps/cli/dist/index.js` or `pnpm --filter @codeforge/dashboard-api dev`.
+   - Run `pnpm build` before invoking `node apps/cli/dist/index.js` or `pnpm --filter @omneaxa/dashboard-api dev`.
 3. **PowerShell `&&` syntax error in Windows PowerShell 5.1**:
    - Windows PowerShell 5.1 does not support `&&`. Run commands on separate lines or use `; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }`.

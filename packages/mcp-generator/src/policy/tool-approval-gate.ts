@@ -1,4 +1,4 @@
-import type { ToolCandidateAnalysis } from '@codeforge/intelligence';
+import type { ToolCandidateAnalysis } from '@omneaxa/intelligence';
 import type { ApprovalStatus, BlueprintRiskLevel } from '../types.js';
 
 export interface ApprovalGateInput {

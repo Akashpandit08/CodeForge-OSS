@@ -1,14 +1,21 @@
 {
-  "name": "@codeforge/parser-typescript",
+  "name": "@omneaxa/parser-typescript",
   "version": "0.1.0",
   "private": false,
   "description": "TypeScript Compiler API AST parser for CodeForge",
   "license": "Apache-2.0",
-  "keywords": ["codeforge", "typescript", "ast", "parser"],
+  "keywords": [
+    "codeforge",
+    "typescript",
+    "ast",
+    "parser"
+  ],
   "engines": {
     "node": ">=20.0.0"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -24,7 +31,10 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@codeforge/shared": "workspace:*",
+    "@omneaxa/shared": "workspace:*",
     "typescript": "^5.8.2"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

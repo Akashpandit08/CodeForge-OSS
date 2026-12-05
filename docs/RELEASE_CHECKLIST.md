@@ -17,13 +17,13 @@ This checklist separates capabilities that have been **verified locally** in thi
 - [x] Negative CLI failure scenarios: non-existent `--path` (exit `1`), unsupported local `--transport` (exit `1`), external AI provider without `--allow-network-upload` (exit `1`), and secret pattern redaction in CLI error output.
 
 ### Packaging & Isolated CLI Verification
-- [x] Public/private package boundaries: 13 publishable packages (`"private": false`, `license: "MIT"`, `engines: { "node": ">=20.0.0" }`, `files: ["dist"]`); `codeforge` root, `@codeforge/dashboard-api`, `@codeforge/dashboard-web`, and `@codeforge/hosting` kept `"private": true`.
+- [x] Public/private package boundaries: 13 publishable packages (`"private": false`, `license: "MIT"`, `engines: { "node": ">=20.0.0" }`, `files: ["dist"]`); `codeforge` root, `@omneaxa/dashboard-api`, `@omneaxa/dashboard-web`, and `@omneaxa/hosting` kept `"private": true`.
 - [x] `pnpm pack` verified on all 13 publishable packages (4 files per tarball, `"workspace:*"` rewritten to `"0.1.0"`, zero `src/`, `tests/`, `examples/`, or `.env*`).
-- [x] Genuine offline `pnpm install` of `@codeforge/cli` + 12 internal tarballs into an isolated temporary project (using `D:\.pnpm-store\v11` and `allowBuilds: { tree-sitter-python: false }`), followed by `codeforge --help`, TypeScript `scan`, and Python `scan`.
+- [x] Genuine offline `pnpm install` of `@omneaxa/codeforge-cli` + 12 internal tarballs into an isolated temporary project (using `D:\.pnpm-store\v11` and `allowBuilds: { tree-sitter-python: false }`), followed by `codeforge --help`, TypeScript `scan`, and Python `scan`.
 - [x] ESM `import()` verification of all 12 library `dist/index.js` entry points.
 
 ### Dashboard, Enterprise Security & Hosted Gateway (Local/Mocked)
-- [x] Local Dashboard API dev runner (`pnpm --filter @codeforge/dashboard-api dev`) + Vite Web dev server `/api` proxy smoke test (`apps/dashboard-web/tests/dashboard-web.test.ts`), including `NODE_ENV=production` refusal and loopback-only binding.
+- [x] Local Dashboard API dev runner (`pnpm --filter @omneaxa/dashboard-api dev`) + Vite Web dev server `/api` proxy smoke test (`apps/dashboard-web/tests/dashboard-web.test.ts`), including `NODE_ENV=production` refusal and loopback-only binding.
 - [x] RBAC (`owner`, `admin`, `operator`, `developer`, `viewer`), organizations, teams, and header-spoofing rejection (`tests/rbac-access-control.test.ts`).
 - [x] OIDC/JWT (`RS256`/`ES256`, `iss`/`aud`/`exp`/`nbf`, JWKS `kid` rotation), `cf_live_` API key creation/rotation/revocation, and `RevocationStore` enforcement across `DashboardApiServer` and `HostedGatewayServer` (`tests/enterprise-auth-revocation.test.ts`).
 - [x] AES-256-GCM `EncryptedFileSecretStore` (write-only API, metadata-only retrieval, tampering rejection, versioning) and `TenantSecurityPolicy` enforcement (`tests/secrets-security-policy.test.ts`).
@@ -37,7 +37,7 @@ This checklist separates capabilities that have been **verified locally** in thi
 
 ## 2. Requires External Infrastructure (Not Yet Verified)
 
-- [ ] **Public npm Registry Installation**: Publishing to npm and running `npm install -g @codeforge/cli` / `npx @codeforge/cli` against a live online registry (blocked in this offline environment).
+- [ ] **Public npm Registry Installation**: Publishing to npm and running `npm install -g @omneaxa/codeforge-cli` / `npx @omneaxa/codeforge-cli` against a live online registry (blocked in this offline environment).
 - [ ] **Real Container Execution (Docker Daemon)**: Live container startup, non-root execution, read-only rootfs, dropped capabilities, and resource/network enforcement against a running Docker daemon (Docker daemon was not running in this environment).
 - [ ] **Real OIDC Identity Provider**: Live JWKS fetching and token issuance from an enterprise OIDC IdP (`jwksUri`) rather than injectable test JWKS.
 - [ ] **TLS & Production Ingress**: HTTPS termination, reverse proxy, rate limiting, and CSRF/CORS hardening at the edge.

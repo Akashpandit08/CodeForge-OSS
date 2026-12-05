@@ -11,14 +11,14 @@ import {
   AIProviderNameSchema,
   OsCredentialStore,
   redactSecret,
-} from '@codeforge/ai-engine';
-import { CODEFORGE_VERSION } from '@codeforge/core';
-import { CODEFORGE_DIR, ConfigError } from '@codeforge/shared';
+} from '@omneaxa/ai-engine';
+import { CODEFORGE_VERSION } from '@omneaxa/core';
+import { CODEFORGE_DIR, ConfigError } from '@omneaxa/shared';
 import { parseOutputFormat } from '../config/cli-options.js';
 import { printError, printSuccess } from '../ui/formatter.js';
 
 const execFileAsync = promisify(execFile);
-const CLI_PACKAGE_NAME = '@codeforge/cli';
+const CLI_PACKAGE_NAME = '@omneaxa/codeforge-cli';
 
 export type CliInstallationMethod =
   | 'source-workspace'
@@ -79,7 +79,7 @@ export function detectCliInstallation(
     };
   }
 
-  if (normalized.includes('/node_modules/@codeforge/cli/')) {
+  if (normalized.includes('/node_modules/@omneaxa/codeforge-cli/')) {
     return {
       method: 'npm-global',
       entryPath: resolved,

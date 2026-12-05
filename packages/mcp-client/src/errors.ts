@@ -1,5 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import { CodeForgeError } from '@codeforge/shared';
+import { CodeForgeError } from '@omneaxa/shared';
 
 const SECRET_PATTERNS = [
   /\bsk-[A-Za-z0-9_-]{8,}\b/g,

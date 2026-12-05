@@ -1,5 +1,5 @@
 import type { Command } from 'commander';
-import { initProject } from '@codeforge/core';
+import { initProject } from '@omneaxa/core';
 import { printError, printSuccess, printWarning } from '../ui/formatter.js';
 
 interface InitCommandOptions {

@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import type { SupportedLanguage } from '@codeforge/shared';
+import type { SupportedLanguage } from '@omneaxa/shared';
 import type { AIProviderName } from '../types.js';
 import type { ImmutablePhase2Assessment } from '../context/code-context.js';
 

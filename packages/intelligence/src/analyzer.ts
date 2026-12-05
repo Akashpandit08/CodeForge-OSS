@@ -1,4 +1,4 @@
-import type { ParsedFileResult } from '@codeforge/shared';
+import type { ParsedFileResult } from '@omneaxa/shared';
 import { mapApiRelationships } from './api-relationships.js';
 import { analyzeToolCandidates } from './candidate-analyzer.js';
 import { analyzeDependencies } from './dependency-analyzer.js';

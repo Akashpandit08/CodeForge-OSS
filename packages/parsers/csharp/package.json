@@ -1,14 +1,22 @@
 {
-  "name": "@codeforge/parser-csharp",
+  "name": "@omneaxa/parser-csharp",
   "version": "0.1.0",
   "private": false,
   "description": "Structural C# AST/lexical parser for CodeForge",
   "license": "Apache-2.0",
-  "keywords": ["codeforge", "csharp", "dotnet", "ast", "parser"],
+  "keywords": [
+    "codeforge",
+    "csharp",
+    "dotnet",
+    "ast",
+    "parser"
+  ],
   "engines": {
     "node": ">=20.0.0"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -24,6 +32,9 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@codeforge/shared": "workspace:*"
+    "@omneaxa/shared": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

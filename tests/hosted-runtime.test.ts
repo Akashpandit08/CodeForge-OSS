@@ -10,7 +10,7 @@ import {
   RuntimeError,
   parseRuntimeConfig,
   type HostedFetchFn,
-} from '@codeforge/runtime';
+} from '@omneaxa/runtime';
 
 const execFileAsync = promisify(execFile);
 const CLI_BIN = path.resolve('apps/cli/dist/index.js');

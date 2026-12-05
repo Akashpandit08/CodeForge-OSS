@@ -1,4 +1,4 @@
-import type { CodeIntelligenceReport } from '@codeforge/intelligence';
+import type { CodeIntelligenceReport } from '@omneaxa/intelligence';
 import type {
   ClassInfo,
   DetectedFramework,
@@ -7,8 +7,8 @@ import type {
   ImportInfo,
   ScannedFileInfo,
   SupportedLanguage,
-} from '@codeforge/shared';
-import { createStableId } from '@codeforge/shared';
+} from '@omneaxa/shared';
+import { createStableId } from '@omneaxa/shared';
 import {
   MANIFEST_SCHEMA_VERSION,
   ProjectManifestSchema,

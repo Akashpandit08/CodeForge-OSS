@@ -14,13 +14,13 @@ import type {
   ParameterInfo,
   ParsedFileResult,
   PropertyInfo,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 import {
   classifyCallExpression,
   classifyDecorator,
   createStableId,
   normalizePath,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 
 const TS_EXTENSIONS = ['.ts', '.tsx', '.mts', '.cts'] as const;
 

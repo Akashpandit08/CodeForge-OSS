@@ -16,14 +16,14 @@ import {
   type ParsedFileResult,
   type ScanProgressCallback,
   type SupportedLanguage,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 import {
   buildProjectManifest,
   readManifest,
   writeManifest,
   type AIAnalysisManifest,
   type ProjectManifest,
-} from '@codeforge/manifest';
+} from '@omneaxa/manifest';
 import {
   AnalysisCache,
   FallbackAIProvider,
@@ -44,14 +44,14 @@ import {
   type AIProviderName,
   type GeneratedToolDescription,
   type SemanticFunctionAnalysis,
-} from '@codeforge/ai-engine';
+} from '@omneaxa/ai-engine';
 import {
   buildToolBlueprints,
   emitTypeScriptMcpProject,
   validateGeneratedMcpProject,
   writeGeneratedMcpProject,
   type SkippedToolEmission,
-} from '@codeforge/mcp-generator';
+} from '@omneaxa/mcp-generator';
 import {
   SURFACE_CACHE_VERSION,
   ScanInterruptedError,
@@ -63,9 +63,9 @@ import {
   withSurfaceCacheLock,
   type SurfaceCacheEntry,
 } from './surface-cache.js';
-import { ProjectScanner, type SkippedFile } from '@codeforge/scanner';
-import { FrameworkDetectorRegistry } from '@codeforge/framework-detectors';
-import { analyzeCodeIntelligence } from '@codeforge/intelligence';
+import { ProjectScanner, type SkippedFile } from '@omneaxa/scanner';
+import { FrameworkDetectorRegistry } from '@omneaxa/framework-detectors';
+import { analyzeCodeIntelligence } from '@omneaxa/intelligence';
 import { ParserRegistry } from './parser-registry.js';
 
 export const CODEFORGE_VERSION = '0.1.0';

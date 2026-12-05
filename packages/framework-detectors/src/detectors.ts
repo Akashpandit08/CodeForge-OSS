@@ -1,4 +1,4 @@
-import type { DetectedFramework, FrameworkId, SupportedLanguage } from '@codeforge/shared';
+import type { DetectedFramework, FrameworkId, SupportedLanguage } from '@omneaxa/shared';
 import type { FrameworkDetectionContext, FrameworkDetector } from './types.js';
 
 function getPackageJsonDeps(context: FrameworkDetectionContext): Set<string> {

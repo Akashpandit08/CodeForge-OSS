@@ -1,4 +1,4 @@
-import { ConfigError, SupportedLanguageSchema, type SupportedLanguage } from '@codeforge/shared';
+import { ConfigError, SupportedLanguageSchema, type SupportedLanguage } from '@omneaxa/shared';
 
 export type OutputFormat = 'text' | 'json';
 

@@ -1,6 +1,6 @@
 # Project Manifest
 
-The CodeForge project manifest is stored at `.codeforge/manifest.json` and validated against `ProjectManifestSchema` in `@codeforge/manifest`.
+The CodeForge project manifest is stored at `.codeforge/manifest.json` and validated against `ProjectManifestSchema` in `@omneaxa/manifest`.
 
 ## Top-Level Structure
 

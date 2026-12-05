@@ -4,8 +4,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { describe, expect, it } from 'vitest';
-import { analyzeProject, generateMcpProject, planGenerationFromManifest } from '@codeforge/core';
-import { buildToolBlueprints } from '@codeforge/mcp-generator';
+import { analyzeProject, generateMcpProject, planGenerationFromManifest } from '@omneaxa/core';
+import { buildToolBlueprints } from '@omneaxa/mcp-generator';
 
 const execFileAsync = promisify(execFile);
 const CLI_ENTRY = path.resolve(process.cwd(), 'apps/cli/dist/index.js');

@@ -1,6 +1,6 @@
-# CodeForge Phase 6 – Runtime Architecture (`@codeforge/runtime`)
+# CodeForge Phase 6 – Runtime Architecture (`@omneaxa/runtime`)
 
-`@codeforge/runtime` establishes the execution mode and lifecycle foundation for running CodeForge-generated MCP servers in **Local Mode** and **Hosted Mode** (Milestone 1 foundation).
+`@omneaxa/runtime` establishes the execution mode and lifecycle foundation for running CodeForge-generated MCP servers in **Local Mode** and **Hosted Mode** (Milestone 1 foundation).
 
 ## 1. Local vs. Hosted Execution Modes
 

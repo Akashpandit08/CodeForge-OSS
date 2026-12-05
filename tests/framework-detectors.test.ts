@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { FrameworkDetectorRegistry } from '@codeforge/framework-detectors';
-import { TypeScriptParser } from '@codeforge/parser-typescript';
-import { PythonParser } from '@codeforge/parser-python';
+import { FrameworkDetectorRegistry } from '@omneaxa/framework-detectors';
+import { TypeScriptParser } from '@omneaxa/parser-typescript';
+import { PythonParser } from '@omneaxa/parser-python';
 
 describe('FrameworkDetectorRegistry', () => {
   it('detects NestJS with confidence and evidence', async () => {

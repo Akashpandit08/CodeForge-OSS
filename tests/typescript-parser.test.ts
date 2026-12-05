@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { TypeScriptParser } from '@codeforge/parser-typescript';
+import { TypeScriptParser } from '@omneaxa/parser-typescript';
 
 describe('TypeScriptParser', () => {
   const parser = new TypeScriptParser();

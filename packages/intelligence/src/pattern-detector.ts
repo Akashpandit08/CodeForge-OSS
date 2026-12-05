@@ -1,5 +1,5 @@
-import type { FunctionInfo, ParsedFileResult } from '@codeforge/shared';
-import { createStableId } from '@codeforge/shared';
+import type { FunctionInfo, ParsedFileResult } from '@omneaxa/shared';
+import { createStableId } from '@omneaxa/shared';
 import type { BusinessLogicPattern, DatabaseInteraction } from './types.js';
 
 const WRITE_PATTERNS = [

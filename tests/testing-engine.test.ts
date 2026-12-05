@@ -6,7 +6,7 @@ import {
   TestOrchestrator,
   TestRegistry,
   resolveTestEngineConfig,
-} from '@codeforge/testing';
+} from '@omneaxa/testing';
 
 const execFileAsync = promisify(execFile);
 const CLI_BIN = path.resolve('apps/cli/dist/index.js');

@@ -1,5 +1,5 @@
 {
-  "name": "@codeforge/ai-engine",
+  "name": "@omneaxa/ai-engine",
   "version": "0.1.0",
   "private": false,
   "description": "Bounded semantic AI analysis, description generation, and Draft 2020-12 schema suggester",
@@ -34,11 +34,14 @@
     "@aws-sdk/client-bedrock": "^3.1183.0",
     "@aws-sdk/client-bedrock-runtime": "^3.1183.0",
     "@aws-sdk/credential-providers": "^3.1183.0",
-    "@codeforge/intelligence": "workspace:*",
-    "@codeforge/manifest": "workspace:*",
-    "@codeforge/shared": "workspace:*",
+    "@omneaxa/intelligence": "workspace:*",
+    "@omneaxa/manifest": "workspace:*",
+    "@omneaxa/shared": "workspace:*",
     "@napi-rs/keyring": "^2.1.2",
     "google-auth-library": "^11.3.4",
     "zod": "^3.24.2"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

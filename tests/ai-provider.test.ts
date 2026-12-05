@@ -4,7 +4,7 @@ import {
   MockProvider,
   createAIProvider,
   type AICompletionRequest,
-} from '@codeforge/ai-engine';
+} from '@omneaxa/ai-engine';
 
 const SAMPLE_REQUEST: AICompletionRequest = {
   systemPrompt: 'Analyze the function.',

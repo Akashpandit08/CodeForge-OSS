@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { scanProject } from '@codeforge/core';
-import { validateManifest } from '@codeforge/manifest';
-import { createTempProject } from '@codeforge/testing';
+import { scanProject } from '@omneaxa/core';
+import { validateManifest } from '@omneaxa/manifest';
+import { createTempProject } from '@omneaxa/testing';
 
 describe('Phase 2 – Code Intelligence Engine', () => {
   it('analyzes nested calls, controller-service-DB mappings, auth, side effects, circular deps, and unsafe functions in TypeScript', async () => {

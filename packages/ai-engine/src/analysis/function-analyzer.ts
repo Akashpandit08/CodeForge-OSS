@@ -1,4 +1,4 @@
-import { normalizePath } from '@codeforge/shared';
+import { normalizePath } from '@omneaxa/shared';
 import type { AIProviderName } from '../types.js';
 import type { AnalysisCache } from '../cache/analysis-cache.js';
 import { computeCacheKey, hashSourceContent } from '../cache/analysis-cache.js';

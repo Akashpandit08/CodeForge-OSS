@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { ToolBlueprint } from '@codeforge/mcp-generator';
+import type { ToolBlueprint } from '@omneaxa/mcp-generator';
 import {
   TestOrchestrator,
   TestRegistry,
@@ -10,7 +10,7 @@ import {
   executeWithTestableSecurityGate,
   registerAdapterTests,
   registerSchemaTests,
-} from '@codeforge/testing';
+} from '@omneaxa/testing';
 
 function makeBlueprint(overrides: Partial<ToolBlueprint> = {}): ToolBlueprint {
   return {

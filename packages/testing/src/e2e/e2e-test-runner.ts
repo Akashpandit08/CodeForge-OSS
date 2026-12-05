@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
-import type { ToolBlueprint } from '@codeforge/mcp-generator';
+import type { ToolBlueprint } from '@omneaxa/mcp-generator';
 import { redactSensitiveTestText } from '../test-context.js';
 import type { E2EGeneratedProjectValidation } from './e2e-test-types.js';
 

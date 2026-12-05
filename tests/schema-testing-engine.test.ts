@@ -7,10 +7,10 @@ import {
   generateInputSchemaCases,
   registerSchemaTests,
   type SchemaTargetInput,
-} from '@codeforge/testing';
-import { scanProject } from '@codeforge/core';
-import { buildToolBlueprints } from '@codeforge/mcp-generator';
-import { createTempProject } from '@codeforge/testing';
+} from '@omneaxa/testing';
+import { scanProject } from '@omneaxa/core';
+import { buildToolBlueprints } from '@omneaxa/mcp-generator';
+import { createTempProject } from '@omneaxa/testing';
 
 describe('Phase 5 – Milestone 2: Schema Testing Engine', () => {
   it('generates and passes comprehensive Draft 2020-12 input and output schema tests', async () => {

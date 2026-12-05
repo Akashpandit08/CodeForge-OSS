@@ -8,7 +8,7 @@ import type {
   LanguageParser,
   ParameterInfo,
   ParsedFileResult,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 
 function findBlockEndLine(lines: string[], startIndex: number): number {
   let depth = 0;

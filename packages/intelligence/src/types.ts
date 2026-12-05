@@ -1,4 +1,4 @@
-import type { HttpMethod, ParameterInfo, SupportedLanguage } from '@codeforge/shared';
+import type { HttpMethod, ParameterInfo, SupportedLanguage } from '@omneaxa/shared';
 
 export type RiskLevel = 'low' | 'medium' | 'high' | 'critical';
 

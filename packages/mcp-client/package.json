@@ -1,14 +1,22 @@
 {
-  "name": "@codeforge/mcp-client",
+  "name": "@omneaxa/mcp-client",
   "version": "0.1.0",
   "private": false,
   "description": "Reusable MCP client supporting stdio and streamable_http transports with Ajv validation and secret redaction",
   "license": "MIT",
-  "keywords": ["codeforge", "mcp", "mcp-client", "stdio", "streamable-http"],
+  "keywords": [
+    "codeforge",
+    "mcp",
+    "mcp-client",
+    "stdio",
+    "streamable-http"
+  ],
   "engines": {
     "node": ">=20.0.0"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -24,8 +32,11 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@codeforge/shared": "workspace:*",
+    "@omneaxa/shared": "workspace:*",
     "@modelcontextprotocol/client": "2.4.0",
     "ajv": "8.20.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

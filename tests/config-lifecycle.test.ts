@@ -4,8 +4,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { describe, expect, it, vi } from 'vitest';
-import { OsCredentialStore, type KeyringEntryFactory } from '@codeforge/ai-engine';
-import { createDefaultConfig, loadConfig, saveConfig } from '@codeforge/shared';
+import { OsCredentialStore, type KeyringEntryFactory } from '@omneaxa/ai-engine';
+import { createDefaultConfig, loadConfig, saveConfig } from '@omneaxa/shared';
 import {
   checkLatestCliVersion,
   detectCliInstallation,
@@ -159,11 +159,11 @@ describe('Milestone 5 — Config, Key Lifecycle, Update & Uninstall', () => {
     expect(sourceInfo.method).toBe('source-workspace');
     expect(sourceInfo.supportsSelfUpdate).toBe(false);
 
-    const npmInfo = detectCliInstallation('/usr/local/lib/node_modules/@codeforge/cli/dist/index.js');
+    const npmInfo = detectCliInstallation('/usr/local/lib/node_modules/@omneaxa/codeforge-cli/dist/index.js');
     expect(npmInfo.method).toBe('npm-global');
     expect(npmInfo.supportsSelfUpdate).toBe(true);
 
-    const pnpmInfo = detectCliInstallation('/home/user/.local/share/pnpm/global/5/.pnpm/@codeforge+cli/node_modules/@codeforge/cli/dist/index.js');
+    const pnpmInfo = detectCliInstallation('/home/user/.local/share/pnpm/global/5/.pnpm/@codeforge+cli/node_modules/@omneaxa/codeforge-cli/dist/index.js');
     expect(pnpmInfo.method).toBe('pnpm-global');
     expect(pnpmInfo.supportsSelfUpdate).toBe(true);
 

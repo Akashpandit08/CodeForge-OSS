@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { PythonParser } from '@codeforge/parser-python';
+import { PythonParser } from '@omneaxa/parser-python';
 
 describe('PythonParser', () => {
   const parser = new PythonParser();

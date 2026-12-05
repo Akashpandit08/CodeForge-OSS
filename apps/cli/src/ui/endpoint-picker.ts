@@ -1,6 +1,6 @@
 import readline from 'node:readline/promises';
 import { stdin as defaultInput, stdout as defaultOutput } from 'node:process';
-import type { GenerationCandidatePreview } from '@codeforge/core';
+import type { GenerationCandidatePreview } from '@omneaxa/core';
 
 export function parseEndpointSelectionInput(
   raw: string,

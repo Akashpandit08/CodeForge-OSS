@@ -1,4 +1,4 @@
-import type { ToolBlueprint } from '@codeforge/mcp-generator';
+import type { ToolBlueprint } from '@omneaxa/mcp-generator';
 import type { TestRegistry } from '../test-registry.js';
 import type { TestCaseDefinition } from '../types.js';
 import { generateInputSchemaCases } from './input-schema-tests.js';

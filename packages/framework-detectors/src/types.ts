@@ -3,7 +3,7 @@ import type {
   FrameworkId,
   ParsedFileResult,
   SupportedLanguage,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 
 export interface DetectorConfigFile {
   name: string;

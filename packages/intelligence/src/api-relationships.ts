@@ -1,5 +1,5 @@
-import type { EndpointInfo, FunctionInfo, ParsedFileResult } from '@codeforge/shared';
-import { createStableId } from '@codeforge/shared';
+import type { EndpointInfo, FunctionInfo, ParsedFileResult } from '@omneaxa/shared';
+import { createStableId } from '@omneaxa/shared';
 import type {
   ApiRelationshipMapping,
   DatabaseInteraction,

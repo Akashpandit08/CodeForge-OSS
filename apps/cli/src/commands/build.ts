@@ -1,9 +1,9 @@
 import { randomUUID } from 'node:crypto';
 import path from 'node:path';
 import type { Command } from 'commander';
-import { AIProviderNameSchema, redactSecret } from '@codeforge/ai-engine';
-import { ScanInterruptedError, parseDurationToMs, scanProject } from '@codeforge/core';
-import { CODEFORGE_DIR, appendLedgerEntry } from '@codeforge/shared';
+import { AIProviderNameSchema, redactSecret } from '@omneaxa/ai-engine';
+import { ScanInterruptedError, parseDurationToMs, scanProject } from '@omneaxa/core';
+import { CODEFORGE_DIR, appendLedgerEntry } from '@omneaxa/shared';
 import { parseLanguageOption, parseOutputFormat } from '../config/cli-options.js';
 import { createProgressReporter, printError } from '../ui/formatter.js';
 import { runGenerateCommand, type GenerateCommandOptions } from './generate.js';

@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { describe, expect, it } from 'vitest';
-import { generateMcpProject } from '@codeforge/core';
+import { generateMcpProject } from '@omneaxa/core';
 import {
   type CodeForgeMcpClient,
   ConnectionError,
@@ -16,7 +16,7 @@ import {
   ValidationError,
   connectMcpClient,
   type McpClientConnectConfig,
-} from '@codeforge/mcp-client';
+} from '@omneaxa/mcp-client';
 
 const execFileAsync = promisify(execFile);
 
@@ -242,7 +242,7 @@ async function startMockStreamableHttpServer(options?: {
   };
 }
 
-describe('@codeforge/mcp-client', () => {
+describe('@omneaxa/mcp-client', () => {
   it('caches listTools and bypasses cache on refreshTools', async () => {
     const mock = await startMockStreamableHttpServer();
     let client: CodeForgeMcpClient | undefined;

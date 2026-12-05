@@ -6,7 +6,7 @@ import {
 } from 'node:child_process';
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
-import { isPathInsideRoot, type Logger } from '@codeforge/shared';
+import { isPathInsideRoot, type Logger } from '@omneaxa/shared';
 import { redactRuntimeText, type RuntimeConfig } from './runtime-config.js';
 import { RuntimeConfigError, RuntimeError } from './runtime-errors.js';
 import { BaseCodeForgeRuntime } from './runtime-interface.js';

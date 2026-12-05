@@ -119,10 +119,10 @@ Open two terminals in the repository root:
 
 ```bash
 # Terminal 1: Dashboard API dev runner (http://127.0.0.1:4310)
-pnpm --filter @codeforge/dashboard-api dev
+pnpm --filter @omneaxa/dashboard-api dev
 
 # Terminal 2: Dashboard Web UI (http://127.0.0.1:5173)
-pnpm --filter @codeforge/dashboard-web dev
+pnpm --filter @omneaxa/dashboard-web dev
 ```
 
 - **Expected result**: Copy the `cf_dev_...` bearer token printed in Terminal 1, open `http://127.0.0.1:5173`, and sign in. See [Dashboard Guide](DASHBOARD_GUIDE.md) for a full walkthrough.

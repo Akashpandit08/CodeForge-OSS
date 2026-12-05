@@ -4,8 +4,8 @@ import {
   createRuntime,
   parseRuntimeMode,
   type RuntimeConfigInput,
-} from '@codeforge/runtime';
-import { ConfigError } from '@codeforge/shared';
+} from '@omneaxa/runtime';
+import { ConfigError } from '@omneaxa/shared';
 import { parseOutputFormat } from '../config/cli-options.js';
 import { printError, printSuccess } from '../ui/formatter.js';
 

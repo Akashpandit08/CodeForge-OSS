@@ -1,4 +1,4 @@
-import type { ToolBlueprint } from '@codeforge/mcp-generator';
+import type { ToolBlueprint } from '@omneaxa/mcp-generator';
 import { synthesizeValidValue } from '../schema/input-schema-tests.js';
 import type { JsonSchemaLike } from '../schema/schema-test-types.js';
 import type { TestRegistry } from '../test-registry.js';

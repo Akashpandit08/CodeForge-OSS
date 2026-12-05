@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import type { ProjectManifest } from '@codeforge/manifest';
+import type { ProjectManifest } from '@omneaxa/manifest';
 import type { AnalysisCache } from '../cache/analysis-cache.js';
 import { ContextBuilderOptionsSchema, type ContextBuilderOptions } from '../context/code-context.js';
 import { buildCodeContexts } from '../context/context-builder.js';

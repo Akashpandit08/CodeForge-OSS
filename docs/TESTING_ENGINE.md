@@ -1,6 +1,6 @@
-# CodeForge Phase 5 – Testing Engine (`@codeforge/testing`)
+# CodeForge Phase 5 – Testing Engine (`@omneaxa/testing`)
 
-`@codeforge/testing` provides a deterministic, extensible validation and test execution framework for CodeForge MCP servers.
+`@omneaxa/testing` provides a deterministic, extensible validation and test execution framework for CodeForge MCP servers.
 
 ## Architecture (Milestone 1)
 

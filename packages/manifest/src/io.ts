@@ -1,6 +1,6 @@
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
-import { CODEFORGE_DIR, MANIFEST_FILE_NAME } from '@codeforge/shared';
+import { CODEFORGE_DIR, MANIFEST_FILE_NAME } from '@omneaxa/shared';
 import { ProjectManifestSchema, type ProjectManifest } from './schema.js';
 
 export function validateManifest(data: unknown): ProjectManifest {

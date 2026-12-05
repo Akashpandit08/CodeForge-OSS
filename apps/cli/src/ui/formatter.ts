@@ -3,9 +3,9 @@ import type {
   GenerateMcpProjectResult,
   ProjectInfoSummary,
   ScanProjectResult,
-} from '@codeforge/core';
-import { buildMcpClientConfigSnippets } from '@codeforge/mcp-generator';
-import { redactRuntimeText } from '@codeforge/runtime';
+} from '@omneaxa/core';
+import { buildMcpClientConfigSnippets } from '@omneaxa/mcp-generator';
+import { redactRuntimeText } from '@omneaxa/runtime';
 
 const useColor = process.stdout.isTTY && !process.env.NO_COLOR;
 

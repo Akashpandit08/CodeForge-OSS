@@ -2,7 +2,7 @@ import { execFile } from 'node:child_process';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { describe, expect, it, vi } from 'vitest';
-import { analyzeProject } from '@codeforge/core';
+import { analyzeProject } from '@omneaxa/core';
 import {
   AIProviderConfigSchema,
   AIProviderError,
@@ -17,7 +17,7 @@ import {
   listAIProviderStatuses,
   type AICompletionRequest,
   type AIProvider,
-} from '@codeforge/ai-engine';
+} from '@omneaxa/ai-engine';
 
 const SAMPLE_REQUEST: AICompletionRequest = {
   systemPrompt: 'Analyze the function.',

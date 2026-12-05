@@ -4,7 +4,7 @@ import type {
   Logger,
   ScanProgressCallback,
   SupportedLanguage,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 import {
   DEFAULT_IGNORED_DIRS,
   ScannerError,
@@ -14,7 +14,7 @@ import {
   isPathInsideRoot,
   isSensitiveFile,
   normalizePath,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 
 export interface DiscoveredFile {
   absolutePath: string;

@@ -27,14 +27,20 @@ Everything runs **client-side on your machine** using static AST parsers (`TypeS
 
 ## Installation
 
-Requires **Node.js 20+** and **pnpm 9+**.
+Requires **Node.js 20+** (`pnpm 9+` when building from source).
+
+```bash
+npm install -g @omneaxa/codeforge-cli
+```
+
+Or build and link from source:
 
 ```bash
 git clone https://github.com/Akashpandit08/CodeForge-OSS.git
 cd CodeForge-OSS
 pnpm install
 pnpm build
-pnpm --filter @codeforge/cli link --global
+pnpm --filter @omneaxa/codeforge-cli link --global
 ```
 
 Verify installation:
@@ -222,18 +228,18 @@ Paste the generated server entrypoint into `claude_desktop_config.json` or `.cur
 
 ```mermaid
 flowchart LR
-    Code["Source Code (TS / Python / Go / Java / Rust / C#)"] --> Scan["@codeforge/scanner + @codeforge/parsers/*"]
-    Scan --> Manifest["@codeforge/manifest (.codeforge/manifest.json)"]
-    Manifest --> Intel["@codeforge/intelligence (Risk & Call Graph)"]
-    Intel --> AI["@codeforge/ai-engine (Mock / Ollama / Opt-in Providers)"]
-    AI --> Gen["@codeforge/mcp-generator (TypeScript MCP Server)"]
-    Gen --> Test["@codeforge/testing (Draft 2020-12 + Protocol Tests)"]
-    Test --> Run["@codeforge/runtime & @codeforge/mcp-client (stdio / HTTP)"]
+    Code["Source Code (TS / Python / Go / Java / Rust / C#)"] --> Scan["@omneaxa/scanner + @omneaxa/parsers/*"]
+    Scan --> Manifest["@omneaxa/manifest (.codeforge/manifest.json)"]
+    Manifest --> Intel["@omneaxa/intelligence (Risk & Call Graph)"]
+    Intel --> AI["@omneaxa/ai-engine (Mock / Ollama / Opt-in Providers)"]
+    AI --> Gen["@omneaxa/mcp-generator (TypeScript MCP Server)"]
+    Gen --> Test["@omneaxa/testing (Draft 2020-12 + Protocol Tests)"]
+    Test --> Run["@omneaxa/runtime & @omneaxa/mcp-client (stdio / HTTP)"]
 ```
 
 | Package | Description |
 | :--- | :--- |
-| `apps/cli` (`@codeforge/cli`) | Developer CLI (`codeforge` binary) |
+| `apps/cli` (`@omneaxa/codeforge-cli`) | Developer CLI (`codeforge` binary) |
 | `packages/core` | Orchestration (`scan`, `analyze`, `generate`) |
 | `packages/scanner` | Incremental file discovery and AST extraction |
 | `packages/parsers/*` | `typescript`, `python`, `go`, `java`, `rust`, `csharp` parsers |

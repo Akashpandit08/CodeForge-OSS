@@ -1,14 +1,21 @@
 {
-  "name": "@codeforge/mcp-generator",
+  "name": "@omneaxa/mcp-generator",
   "version": "0.1.0",
   "private": false,
   "description": "Policy-gated MCP blueprint planner and standalone TypeScript/Python MCP server generator",
   "license": "Apache-2.0",
-  "keywords": ["codeforge", "mcp", "model-context-protocol", "codegen"],
+  "keywords": [
+    "codeforge",
+    "mcp",
+    "model-context-protocol",
+    "codegen"
+  ],
   "engines": {
     "node": ">=20.0.0"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -24,12 +31,15 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@codeforge/ai-engine": "workspace:*",
-    "@codeforge/intelligence": "workspace:*",
-    "@codeforge/manifest": "workspace:*",
-    "@codeforge/shared": "workspace:*",
+    "@omneaxa/ai-engine": "workspace:*",
+    "@omneaxa/intelligence": "workspace:*",
+    "@omneaxa/manifest": "workspace:*",
+    "@omneaxa/shared": "workspace:*",
     "@modelcontextprotocol/server": "2.4.0",
     "ajv": "8.20.0",
     "zod": "^3.24.2"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

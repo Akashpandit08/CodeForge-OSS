@@ -14,13 +14,13 @@ import type {
   ParameterInfo,
   ParsedFileResult,
   PropertyInfo,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 import {
   classifyCallExpression,
   classifyDecorator,
   createStableId,
   normalizePath,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 
 const PY_EXTENSIONS = ['.py'] as const;
 

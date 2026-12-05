@@ -6,15 +6,15 @@ CodeForge is structured as an **open-core** monorepo with zero runtime or compil
 
 ### Public Open-Source Packages (Apache-2.0)
 Everything developers need to scan codebases, generate MCP servers, test them, and run them locally:
-- `apps/cli` (`@codeforge/cli`)
+- `apps/cli` (`@omneaxa/codeforge-cli`)
 - `packages/shared`, `packages/scanner`, `packages/framework-detectors`, `packages/manifest`, `packages/intelligence`, `packages/ai-engine`, `packages/mcp-generator`, `packages/testing`, `packages/runtime`, `packages/core`
 - `packages/parsers/*` (`typescript`, `python`, `go`, `java`, `rust`, `csharp`)
 
 ### Private Enterprise Packages (`"private": true`)
 Control-plane, multi-tenant security, Docker orchestration, and SaaS dashboard UI:
-- `packages/hosting` (`@codeforge/hosting`)
-- `apps/dashboard-api` (`@codeforge/dashboard-api`)
-- `apps/dashboard-web` (`@codeforge/dashboard-web`)
+- `packages/hosting` (`@omneaxa/hosting`)
+- `apps/dashboard-api` (`@omneaxa/dashboard-api`)
+- `apps/dashboard-web` (`@omneaxa/dashboard-web`)
 
 ## 2. Exporting the Public Repository
 
@@ -40,4 +40,4 @@ pnpm test
    pnpm sync:public-branch
    git push public public-oss:main
    ```
-4. Publish only the public `@codeforge/*` packages to npm from the public repository.
+4. Publish only the public `@omneaxa/*` packages to npm from the public repository.

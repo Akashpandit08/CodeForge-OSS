@@ -21,7 +21,7 @@ CodeForge is MIT-licensed and local-first. Security fixes are provided for the l
 
 To help maintainers triage and reproduce the issue quickly, please include:
 
-1. **Affected package(s) and version** (e.g., `@codeforge/cli@0.1.0`, `@codeforge/core@0.1.0`).
+1. **Affected package(s) and version** (e.g., `@omneaxa/codeforge-cli@0.1.0`, `@omneaxa/core@0.1.0`).
 2. **Environment details** (OS, Node.js version, and whether running local CLI, generated MCP server, or self-hosted dashboard/runtime).
 3. **Trust boundary affected** (e.g., path/symlink validation, secret redaction, `--allow-network-upload` consent gate, credential storage, auth/RBAC).
 4. **Minimal reproduction steps** or proof-of-concept (without live secrets or production data).

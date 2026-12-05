@@ -48,13 +48,13 @@ describe('E1 — Lazy CLI Command Loading', () => {
       .filter((line) => line.startsWith('import '));
 
     const forbiddenStatic = [
-      '@codeforge/core',
-      '@codeforge/ai-engine',
-      '@codeforge/scanner',
-      '@codeforge/runtime',
-      '@codeforge/hosting',
-      '@codeforge/mcp-generator',
-      '@codeforge/parser-',
+      '@omneaxa/core',
+      '@omneaxa/ai-engine',
+      '@omneaxa/scanner',
+      '@omneaxa/runtime',
+      '@omneaxa/hosting',
+      '@omneaxa/mcp-generator',
+      '@omneaxa/parser-',
     ];
     for (const line of staticImportLines) {
       for (const pkg of forbiddenStatic) {

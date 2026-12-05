@@ -1,6 +1,6 @@
 import path from 'node:path';
 import type { Command } from 'commander';
-import { readLedgerEntries } from '@codeforge/shared';
+import { readLedgerEntries } from '@omneaxa/shared';
 import { parseOutputFormat } from '../config/cli-options.js';
 import { printError } from '../ui/formatter.js';
 

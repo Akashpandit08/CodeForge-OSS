@@ -1,4 +1,4 @@
-import type { Logger } from '@codeforge/shared';
+import type { Logger } from '@omneaxa/shared';
 import { HostedRuntimeInterface } from './hosted-runtime-interface.js';
 import { LocalRuntimeInterface } from './local-runtime-interface.js';
 import { parseRuntimeConfig, type RuntimeConfigInput } from './runtime-config.js';

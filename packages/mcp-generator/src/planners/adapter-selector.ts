@@ -1,4 +1,4 @@
-import type { EndpointInfo, FrameworkId, FunctionInfo } from '@codeforge/shared';
+import type { EndpointInfo, FrameworkId, FunctionInfo } from '@omneaxa/shared';
 import type { AdapterType, BlueprintEndpoint } from '../types.js';
 
 export interface AdapterSelectionInput {

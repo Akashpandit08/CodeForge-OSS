@@ -5,8 +5,8 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
 import { describe, expect, it } from 'vitest';
-import { generateMcpProject } from '@codeforge/core';
-import { createTempProject } from '@codeforge/testing';
+import { generateMcpProject } from '@omneaxa/core';
+import { createTempProject } from '@omneaxa/testing';
 
 const execFileAsync = promisify(execFile);
 const CLI_BIN = path.resolve('apps/cli/dist/index.js');

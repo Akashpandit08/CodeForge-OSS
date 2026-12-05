@@ -5,8 +5,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { describe, expect, it } from 'vitest';
-import { generateMcpProject } from '@codeforge/core';
-import { buildMcpClientConfigSnippets } from '@codeforge/mcp-generator';
+import { generateMcpProject } from '@omneaxa/core';
+import { buildMcpClientConfigSnippets } from '@omneaxa/mcp-generator';
 
 const execFileAsync = promisify(execFile);
 

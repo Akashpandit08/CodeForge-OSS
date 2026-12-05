@@ -38,9 +38,9 @@ pnpm format:check
 ## Workspace Package Conventions
 
 - Packages use ESM (`"type": "module"`) and `tsup` for bundling JS + `.d.ts` declarations (`apps/dashboard-web` uses Vite).
-- Cross-package imports use `@codeforge/<package>` workspace dependencies (`"workspace:*"`).
+- Cross-package imports use `@omneaxa/<package>` workspace dependencies (`"workspace:*"`).
 - Runtime validation uses `zod`.
-- Avoid duplicating logic across packages; place shared helpers in `@codeforge/shared`, `@codeforge/runtime`, or `@codeforge/hosting` as appropriate.
+- Avoid duplicating logic across packages; place shared helpers in `@omneaxa/shared`, `@omneaxa/runtime`, or `@omneaxa/hosting` as appropriate.
 - Preserve existing comments and docstrings unless your change directly updates that behavior.
 
 ## Adding or Modifying a Package
@@ -52,7 +52,7 @@ pnpm format:check
 ## Testing Expectations
 
 - Add unit, integration, and security regression tests in `tests/` (or `apps/dashboard-web/tests/` for UI/client tests).
-- Use temporary directories (`createTempProject` from `@codeforge/testing`) and clean them up in `finally` blocks.
+- Use temporary directories (`createTempProject` from `@omneaxa/testing`) and clean them up in `finally` blocks.
 - Keep tests offline and deterministic; use `MockProvider` / `MockHostingProvider` / injectable JWKS fetchers instead of requiring live external APIs or cloud accounts.
 
 ## Pull Request Expectations

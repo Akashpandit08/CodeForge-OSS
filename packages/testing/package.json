@@ -1,14 +1,22 @@
 {
-  "name": "@codeforge/testing",
+  "name": "@omneaxa/testing",
   "version": "0.1.0",
   "private": false,
   "description": "Offline schema, mocked adapter, and end-to-end testing engine for CodeForge MCP servers",
   "license": "Apache-2.0",
-  "keywords": ["codeforge", "mcp", "testing", "json-schema", "e2e"],
+  "keywords": [
+    "codeforge",
+    "mcp",
+    "testing",
+    "json-schema",
+    "e2e"
+  ],
   "engines": {
     "node": ">=20.0.0"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -24,12 +32,15 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@codeforge/ai-engine": "workspace:*",
-    "@codeforge/core": "workspace:*",
-    "@codeforge/manifest": "workspace:*",
-    "@codeforge/mcp-generator": "workspace:*",
-    "@codeforge/shared": "workspace:*",
+    "@omneaxa/ai-engine": "workspace:*",
+    "@omneaxa/core": "workspace:*",
+    "@omneaxa/manifest": "workspace:*",
+    "@omneaxa/mcp-generator": "workspace:*",
+    "@omneaxa/shared": "workspace:*",
     "ajv": "8.20.0",
     "zod": "^3.24.2"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

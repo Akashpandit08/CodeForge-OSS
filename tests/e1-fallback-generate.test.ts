@@ -7,8 +7,8 @@ import {
   FallbackAIProvider,
   OpenAIProvider,
   type AIProvider,
-} from '@codeforge/ai-engine';
-import { analyzeProject, generateMcpProject } from '@codeforge/core';
+} from '@omneaxa/ai-engine';
+import { analyzeProject, generateMcpProject } from '@omneaxa/core';
 
 const tempDirs: string[] = [];
 
@@ -252,7 +252,7 @@ describe('E1 — Runtime Overload Fallback (fallback_generate)', () => {
       }),
       resolveFallback: async () => {
         const { assertProviderUploadAllowed, SecurityPolicyConfigSchema } = await import(
-          '@codeforge/ai-engine'
+          '@omneaxa/ai-engine'
         );
         const policy = SecurityPolicyConfigSchema.parse({ allowNetworkUpload: false });
         assertProviderUploadAllowed('openai', policy);

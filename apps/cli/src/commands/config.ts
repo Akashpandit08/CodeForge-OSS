@@ -10,7 +10,7 @@ import {
   redactSecret,
   resolveApiKeyWithStore,
   type AIProviderName,
-} from '@codeforge/ai-engine';
+} from '@omneaxa/ai-engine';
 import {
   CodeForgeConfigSchema,
   ConfigError,
@@ -26,7 +26,7 @@ import {
   saveGlobalConfig,
   type CodeForgeConfig,
   type GlobalCodeForgeConfig,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 import { parseOutputFormat } from '../config/cli-options.js';
 import { printError, printSuccess } from '../ui/formatter.js';
 

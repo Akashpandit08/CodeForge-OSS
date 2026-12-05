@@ -42,7 +42,7 @@ Every capability from the gap analysis was verified against the actual CodeForge
 
 ## 2. Empirical Scanner Benchmarks
 
-Benchmarked against the compiled `@codeforge/core` (`scanProject`) on Windows (Node.js v24.18.0) using synthetic mixed TypeScript + Python projects (50% `.ts`, 50% `.py`, 15 functions/file):
+Benchmarked against the compiled `@omneaxa/core` (`scanProject`) on Windows (Node.js v24.18.0) using synthetic mixed TypeScript + Python projects (50% `.ts`, 50% `.py`, 15 functions/file):
 
 | Project Tier | Files | Cold Scan (ms) | Discovery / Parse / Detect / Build (ms) | Incremental Unchanged (ms) | Incremental 5% Changed (ms) | Heap Delta (MB) | Peak RSS (MB) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |

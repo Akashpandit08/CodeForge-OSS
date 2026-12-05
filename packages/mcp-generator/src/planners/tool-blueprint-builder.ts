@@ -1,6 +1,6 @@
-import { CodeForgeError, createStableId, type EndpointInfo, type FunctionInfo } from '@codeforge/shared';
-import type { ProjectManifest } from '@codeforge/manifest';
-import type { ToolCandidateAnalysis } from '@codeforge/intelligence';
+import { CodeForgeError, createStableId, type EndpointInfo, type FunctionInfo } from '@omneaxa/shared';
+import type { ProjectManifest } from '@omneaxa/manifest';
+import type { ToolCandidateAnalysis } from '@omneaxa/intelligence';
 import {
   JSON_SCHEMA_DIALECT,
   JsonSchemaNodeSchema,
@@ -8,7 +8,7 @@ import {
   buildCodeContexts,
   suggestSchemasForFunction,
   type JsonSchemaNode,
-} from '@codeforge/ai-engine';
+} from '@omneaxa/ai-engine';
 import { evaluateToolApproval } from '../policy/tool-approval-gate.js';
 import { selectAdapterForFunction } from './adapter-selector.js';
 import {

@@ -2,12 +2,12 @@ import { execFile } from 'node:child_process';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { describe, expect, it } from 'vitest';
-import { generateMcpProject } from '@codeforge/core';
+import { generateMcpProject } from '@omneaxa/core';
 import {
   E2ETestOrchestrator,
   createTempProject,
   formatE2EReportText,
-} from '@codeforge/testing';
+} from '@omneaxa/testing';
 
 const execFileAsync = promisify(execFile);
 const CLI_BIN = path.resolve('apps/cli/dist/index.js');

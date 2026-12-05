@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import type { Logger } from '@codeforge/shared';
+import type { Logger } from '@omneaxa/shared';
 
 export const TestCategorySchema = z.enum([
   'schema',

@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import type { Command } from 'commander';
-import { ScanInterruptedError, parseDurationToMs, scanProject } from '@codeforge/core';
-import { appendLedgerEntry } from '@codeforge/shared';
+import { ScanInterruptedError, parseDurationToMs, scanProject } from '@omneaxa/core';
+import { appendLedgerEntry } from '@omneaxa/shared';
 import { parseLanguageOption, parseOutputFormat } from '../config/cli-options.js';
 import {
   createProgressReporter,

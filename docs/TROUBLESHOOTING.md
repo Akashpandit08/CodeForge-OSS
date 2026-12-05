@@ -4,7 +4,7 @@
 - **`ERR_PNPM_IGNORED_BUILDS` for `tree-sitter-python@0.25.0`**:
   CodeForge uses `web-tree-sitter` WASM for Python parsing and does not need `tree-sitter-python`'s native build script. Ensure `allowBuilds: { tree-sitter-python: false }` is present in `pnpm-workspace.yaml` (already configured in the repository root).
 - **`Cannot find module .../dist/index.js` or `dist/dev-runner.js`**:
-  Run `pnpm build` from the repository root before running CLI commands or `pnpm --filter @codeforge/dashboard-api dev`.
+  Run `pnpm build` from the repository root before running CLI commands or `pnpm --filter @omneaxa/dashboard-api dev`.
 - **PowerShell `&&` parser error**:
   Windows PowerShell 5.1 does not support `&&`. Run commands on separate lines or use `; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }`.
 

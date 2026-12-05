@@ -1,6 +1,6 @@
 import type { Command } from 'commander';
-import { ScanInterruptedError, analyzeProject, parseDurationToMs } from '@codeforge/core';
-import { ConfigError } from '@codeforge/shared';
+import { ScanInterruptedError, analyzeProject, parseDurationToMs } from '@omneaxa/core';
+import { ConfigError } from '@omneaxa/shared';
 import { parseOutputFormat } from '../config/cli-options.js';
 import {
   createProgressReporter,

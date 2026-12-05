@@ -1,4 +1,4 @@
-import { createLogger, type Logger } from '@codeforge/shared';
+import { createLogger, type Logger } from '@omneaxa/shared';
 import type { RuntimeConfig } from './runtime-config.js';
 import { RuntimeLifecycleError } from './runtime-errors.js';
 import { getModeCapabilities } from './runtime-mode.js';

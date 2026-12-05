@@ -1,5 +1,5 @@
-import { normalizePath, type FunctionInfo } from '@codeforge/shared';
-import type { ProjectManifest } from '@codeforge/manifest';
+import { normalizePath, type FunctionInfo } from '@omneaxa/shared';
+import type { ProjectManifest } from '@omneaxa/manifest';
 import { sanitizeUntrustedText } from '../security/prompt-sanitizer.js';
 import { evaluateCandidatePolicy } from '../security/security-policy.js';
 import {

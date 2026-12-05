@@ -6,14 +6,14 @@ import { PassThrough } from 'node:stream';
 import { pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
 import { describe, expect, it } from 'vitest';
-import { scanProject } from '@codeforge/core';
+import { scanProject } from '@omneaxa/core';
 import {
   buildToolBlueprints,
   emitTypeScriptMcpProject,
   validateGeneratedMcpProject,
   writeGeneratedMcpProject,
-} from '@codeforge/mcp-generator';
-import { createTempProject } from '@codeforge/testing';
+} from '@omneaxa/mcp-generator';
+import { createTempProject } from '@omneaxa/testing';
 
 const execFileAsync = promisify(execFile);
 

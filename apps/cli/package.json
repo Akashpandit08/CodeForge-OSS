@@ -1,14 +1,24 @@
 {
-  "name": "@codeforge/cli",
+  "name": "@omneaxa/codeforge-cli",
   "version": "0.1.0",
   "private": false,
   "description": "CodeForge CLI for code scanning, intelligence, MCP server generation, testing, and serving",
   "license": "Apache-2.0",
-  "keywords": ["codeforge", "cli", "mcp", "typescript", "python"],
+  "keywords": [
+    "codeforge",
+    "cli",
+    "mcp",
+    "typescript",
+    "python"
+  ],
   "engines": {
     "node": ">=20.0.0"
   },
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -27,13 +37,16 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@codeforge/ai-engine": "workspace:*",
-    "@codeforge/core": "workspace:*",
-    "@codeforge/manifest": "workspace:*",
-    "@codeforge/mcp-generator": "workspace:*",
-    "@codeforge/runtime": "workspace:*",
-    "@codeforge/shared": "workspace:*",
-    "@codeforge/testing": "workspace:*",
+    "@omneaxa/ai-engine": "workspace:*",
+    "@omneaxa/core": "workspace:*",
+    "@omneaxa/manifest": "workspace:*",
+    "@omneaxa/mcp-generator": "workspace:*",
+    "@omneaxa/runtime": "workspace:*",
+    "@omneaxa/shared": "workspace:*",
+    "@omneaxa/testing": "workspace:*",
     "commander": "^13.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

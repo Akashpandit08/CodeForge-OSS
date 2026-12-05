@@ -1,4 +1,4 @@
-import { CodeForgeError } from '@codeforge/shared';
+import { CodeForgeError } from '@omneaxa/shared';
 import type {
   AICompletionRequest,
   AICompletionResponse,

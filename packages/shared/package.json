@@ -1,14 +1,21 @@
 {
-  "name": "@codeforge/shared",
+  "name": "@omneaxa/shared",
   "version": "0.1.0",
   "private": false,
   "description": "Shared configuration, errors, logging, and security utilities for CodeForge",
   "license": "Apache-2.0",
-  "keywords": ["codeforge", "shared", "security", "config"],
+  "keywords": [
+    "codeforge",
+    "shared",
+    "security",
+    "config"
+  ],
   "engines": {
     "node": ">=20.0.0"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -25,5 +32,8 @@
   },
   "dependencies": {
     "zod": "^3.24.2"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

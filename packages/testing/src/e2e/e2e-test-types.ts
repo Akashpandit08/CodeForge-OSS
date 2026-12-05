@@ -1,4 +1,4 @@
-import type { ApprovalStatus, BlueprintRiskLevel } from '@codeforge/mcp-generator';
+import type { ApprovalStatus, BlueprintRiskLevel } from '@omneaxa/mcp-generator';
 import type {
   TestAdapterType,
   TestResult,

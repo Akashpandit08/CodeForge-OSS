@@ -7,9 +7,9 @@ import {
   createAIProvider,
   type SemanticFunctionAnalysis,
   type SemanticFunctionOutput,
-} from '@codeforge/ai-engine';
-import { scanProject } from '@codeforge/core';
-import { createTempProject } from '@codeforge/testing';
+} from '@omneaxa/ai-engine';
+import { scanProject } from '@omneaxa/core';
+import { createTempProject } from '@omneaxa/testing';
 
 function buildValidSemanticOutput(
   overrides: Partial<SemanticFunctionOutput> = {},

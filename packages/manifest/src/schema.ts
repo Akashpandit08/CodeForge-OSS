@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { SupportedLanguageSchema } from '@codeforge/shared';
+import { SupportedLanguageSchema } from '@omneaxa/shared';
 
 export const MANIFEST_SCHEMA_VERSION = '1.0' as const;
 

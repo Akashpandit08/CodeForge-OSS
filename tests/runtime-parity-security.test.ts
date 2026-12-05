@@ -12,8 +12,8 @@ import {
   parseRuntimeConfig,
   type CodeForgeRuntime,
   type RuntimeMode,
-} from '@codeforge/runtime';
-import { SchemaTestRunner, createTempProject } from '@codeforge/testing';
+} from '@omneaxa/runtime';
+import { SchemaTestRunner, createTempProject } from '@omneaxa/testing';
 
 const execFileAsync = promisify(execFile);
 const CLI_BIN = path.resolve('apps/cli/dist/index.js');

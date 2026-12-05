@@ -11,8 +11,8 @@ import {
   collectDocsContext,
   computeCacheKey,
   type AIProvider,
-} from '@codeforge/ai-engine';
-import { generateMcpProject } from '@codeforge/core';
+} from '@omneaxa/ai-engine';
+import { generateMcpProject } from '@omneaxa/core';
 import {
   parseEndpointSelectionInput,
   pickEndpointsInteractively,

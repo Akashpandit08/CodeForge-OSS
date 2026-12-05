@@ -16,7 +16,7 @@ import {
   resolveStageModelConfig,
   toAIProviderConfig,
   type AIProviderName,
-} from '@codeforge/ai-engine';
+} from '@omneaxa/ai-engine';
 import {
   AIStageNameSchema,
   ConfigError,
@@ -32,7 +32,7 @@ import {
   saveGlobalConfig,
   type AIConfig,
   type AIStageName,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 import { parseOutputFormat } from '../config/cli-options.js';
 import { printError, printSuccess } from '../ui/formatter.js';
 

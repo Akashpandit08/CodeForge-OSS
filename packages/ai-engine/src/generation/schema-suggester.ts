@@ -1,4 +1,4 @@
-import type { SupportedLanguage } from '@codeforge/shared';
+import type { SupportedLanguage } from '@omneaxa/shared';
 import type { EvidenceCertainty, EvidenceReference, SemanticFunctionAnalysis } from '../analysis/semantic-types.js';
 import type { FunctionCodeContext } from '../context/code-context.js';
 import { AIProviderError } from '../providers/provider.interface.js';

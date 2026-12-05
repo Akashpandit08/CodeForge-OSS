@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { describe, expect, it } from 'vitest';
-import { analyzeProject } from '@codeforge/core';
+import { analyzeProject } from '@omneaxa/core';
 import {
   AIProviderError,
   OsCredentialStore,
@@ -13,7 +13,7 @@ import {
   resolveApiKeyWithStore,
   resolveStageModelConfig,
   type KeyringEntryFactory,
-} from '@codeforge/ai-engine';
+} from '@omneaxa/ai-engine';
 import {
   createDefaultConfig,
   loadConfig,
@@ -23,7 +23,7 @@ import {
   resolveEffectiveAIConfig,
   saveConfig,
   saveGlobalConfig,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 
 const execFileAsync = promisify(execFile);
 

@@ -4,14 +4,14 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { analyzeProject, scanProject } from '@codeforge/core';
+import { analyzeProject, scanProject } from '@omneaxa/core';
 import {
   buildToolBlueprints,
   emitTypeScriptMcpProject,
   validateGeneratedMcpProject,
   writeGeneratedMcpProject,
-} from '@codeforge/mcp-generator';
-import { createTempProject } from '@codeforge/testing';
+} from '@omneaxa/mcp-generator';
+import { createTempProject } from '@omneaxa/testing';
 
 const execFileAsync = promisify(execFile);
 

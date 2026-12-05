@@ -1,6 +1,6 @@
 # Project Scanner Engine
 
-`@codeforge/scanner` implements `ProjectScanner`, responsible for safe, deterministic file discovery.
+`@omneaxa/scanner` implements `ProjectScanner`, responsible for safe, deterministic file discovery.
 
 ## Capabilities
 

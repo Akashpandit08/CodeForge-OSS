@@ -16,8 +16,8 @@ import {
   ScanInterruptedError,
   getSurfaceCachePath,
   scanProject,
-} from '@codeforge/core';
-import { saveConfig, createDefaultConfig } from '@codeforge/shared';
+} from '@omneaxa/core';
+import { saveConfig, createDefaultConfig } from '@omneaxa/shared';
 
 const tempDirs: string[] = [];
 

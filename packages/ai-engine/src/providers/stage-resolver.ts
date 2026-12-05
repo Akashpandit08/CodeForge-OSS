@@ -1,4 +1,4 @@
-import type { AIStageName, EffectiveAIConfig } from '@codeforge/shared';
+import type { AIStageName, EffectiveAIConfig } from '@omneaxa/shared';
 import type { AIProviderConfig, AIProviderName } from '../types.js';
 import { getAIProviderPreset } from './provider.registry.js';
 

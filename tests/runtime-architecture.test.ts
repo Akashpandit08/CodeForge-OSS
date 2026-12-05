@@ -13,8 +13,8 @@ import {
   parseRuntimeConfig,
   parseRuntimeMode,
   redactRuntimeText,
-} from '@codeforge/runtime';
-import { createTempProject } from '@codeforge/testing';
+} from '@omneaxa/runtime';
+import { createTempProject } from '@omneaxa/testing';
 
 const execFileAsync = promisify(execFile);
 const CLI_BIN = path.resolve('apps/cli/dist/index.js');

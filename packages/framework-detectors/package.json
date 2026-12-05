@@ -1,14 +1,22 @@
 {
-  "name": "@codeforge/framework-detectors",
+  "name": "@omneaxa/framework-detectors",
   "version": "0.1.0",
   "private": false,
   "description": "Evidence-based framework detection for TypeScript and Python projects",
   "license": "Apache-2.0",
-  "keywords": ["codeforge", "framework-detection", "nestjs", "express", "fastapi"],
+  "keywords": [
+    "codeforge",
+    "framework-detection",
+    "nestjs",
+    "express",
+    "fastapi"
+  ],
   "engines": {
     "node": ">=20.0.0"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -24,6 +32,9 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@codeforge/shared": "workspace:*"
+    "@omneaxa/shared": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

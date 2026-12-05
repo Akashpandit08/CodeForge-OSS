@@ -1,4 +1,4 @@
-import type { Logger } from '@codeforge/shared';
+import type { Logger } from '@omneaxa/shared';
 import type { ResolvedTestEngineConfig } from './test-config.js';
 import { createTestExecutionContext } from './test-context.js';
 import { TestResultCollector } from './test-result-collector.js';

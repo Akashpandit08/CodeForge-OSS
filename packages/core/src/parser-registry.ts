@@ -1,10 +1,10 @@
-import type { LanguageParser, SupportedLanguage } from '@codeforge/shared';
-import { TypeScriptParser } from '@codeforge/parser-typescript';
-import { PythonParser } from '@codeforge/parser-python';
-import { GoParser } from '@codeforge/parser-go';
-import { JavaParser } from '@codeforge/parser-java';
-import { RustParser } from '@codeforge/parser-rust';
-import { CSharpParser } from '@codeforge/parser-csharp';
+import type { LanguageParser, SupportedLanguage } from '@omneaxa/shared';
+import { TypeScriptParser } from '@omneaxa/parser-typescript';
+import { PythonParser } from '@omneaxa/parser-python';
+import { GoParser } from '@omneaxa/parser-go';
+import { JavaParser } from '@omneaxa/parser-java';
+import { RustParser } from '@omneaxa/parser-rust';
+import { CSharpParser } from '@omneaxa/parser-csharp';
 
 export class ParserRegistry {
   private readonly parsers = new Map<SupportedLanguage, LanguageParser>();

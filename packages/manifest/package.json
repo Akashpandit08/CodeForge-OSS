@@ -1,14 +1,21 @@
 {
-  "name": "@codeforge/manifest",
+  "name": "@omneaxa/manifest",
   "version": "0.1.0",
   "private": false,
   "description": "Zod-validated CodeForge project manifest schema, builder, and I/O",
   "license": "Apache-2.0",
-  "keywords": ["codeforge", "manifest", "zod", "schema"],
+  "keywords": [
+    "codeforge",
+    "manifest",
+    "zod",
+    "schema"
+  ],
   "engines": {
     "node": ">=20.0.0"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -24,8 +31,11 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@codeforge/intelligence": "workspace:*",
-    "@codeforge/shared": "workspace:*",
+    "@omneaxa/intelligence": "workspace:*",
+    "@omneaxa/shared": "workspace:*",
     "zod": "^3.24.2"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

@@ -1,8 +1,8 @@
 import { promises as fs } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
-import { ProjectScanner } from '@codeforge/scanner';
-import { createTempProject } from '@codeforge/testing';
-import { SecurityError } from '@codeforge/shared';
+import { ProjectScanner } from '@omneaxa/scanner';
+import { createTempProject } from '@omneaxa/testing';
+import { SecurityError } from '@omneaxa/shared';
 
 describe('ProjectScanner', () => {
   it('discovers TypeScript and Python files while ignoring default directories', async () => {

@@ -1,6 +1,6 @@
 # CodeForge Phase 3 – AI Engine
 
-`@codeforge/ai-engine` provides a provider-independent, security-first foundation for optional AI semantic enrichment.
+`@omneaxa/ai-engine` provides a provider-independent, security-first foundation for optional AI semantic enrichment.
 
 ## Milestone 1: Provider Foundation
 

@@ -11,7 +11,7 @@ import {
   parseDurationToMs,
   scanProject,
   withSurfaceCacheLock,
-} from '@codeforge/core';
+} from '@omneaxa/core';
 
 const execFileAsync = promisify(execFile);
 const CLI_ENTRY = path.resolve(process.cwd(), 'apps/cli/dist/index.js');

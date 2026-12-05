@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { GoParser } from '@codeforge/parser-go';
-import { JavaParser } from '@codeforge/parser-java';
-import { RustParser } from '@codeforge/parser-rust';
-import { CSharpParser } from '@codeforge/parser-csharp';
-import { ParserRegistry } from '@codeforge/core';
+import { GoParser } from '@omneaxa/parser-go';
+import { JavaParser } from '@omneaxa/parser-java';
+import { RustParser } from '@omneaxa/parser-rust';
+import { CSharpParser } from '@omneaxa/parser-csharp';
+import { ParserRegistry } from '@omneaxa/core';
 
 describe('Multi-language parsers (Go, Java, Rust, C#)', () => {
   it('registers all 6 languages in ParserRegistry', () => {

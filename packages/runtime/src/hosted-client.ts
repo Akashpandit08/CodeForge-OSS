@@ -1,5 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import type { Logger } from '@codeforge/shared';
+import type { Logger } from '@omneaxa/shared';
 import type { HostedCredentialResolver } from './hosted-auth.js';
 import { redactRuntimeText } from './runtime-config.js';
 import { RuntimeAuthError, RuntimeConfigError, RuntimeError } from './runtime-errors.js';

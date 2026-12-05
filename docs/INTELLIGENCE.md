@@ -1,10 +1,10 @@
 # CodeForge Phase 2 – Code Intelligence Engine
 
-`@codeforge/intelligence` transforms Phase 1 AST extractions (`ParsedFileResult`) into an interconnected, deterministic `CodeIntelligenceReport` (`version: "2.0"`).
+`@omneaxa/intelligence` transforms Phase 1 AST extractions (`ParsedFileResult`) into an interconnected, deterministic `CodeIntelligenceReport` (`version: "2.0"`).
 
 ## Architecture
 
-1. **AST Signal & Call-Site Extraction** (`@codeforge/parser-typescript`, `@codeforge/parser-python`, `@codeforge/shared/signals.ts`):
+1. **AST Signal & Call-Site Extraction** (`@omneaxa/parser-typescript`, `@omneaxa/parser-python`, `@omneaxa/shared/signals.ts`):
    - Captures `CallSiteInfo` (caller, callee, receiver, file, line) and `CodeSignalInfo` (`database`, `auth`, `side_effect`, `unsafe`, `business_logic`) during the existing AST walk without executing code.
 2. **Function Relationship Analyzer** (`function-relationships.ts`):
    - Resolves direct, method (`this`/`self`), cross-file imported, and recursive calls into `FunctionRelationship` edges.

@@ -117,7 +117,7 @@ async function main(): Promise<void> {
 main().catch(async (err) => {
   const rawMessage = err instanceof Error ? err.message : String(err);
   try {
-    const { redactRuntimeText } = await import('@codeforge/runtime');
+    const { redactRuntimeText } = await import('@omneaxa/runtime');
     console.error(redactRuntimeText(rawMessage));
   } catch {
     console.error(rawMessage);

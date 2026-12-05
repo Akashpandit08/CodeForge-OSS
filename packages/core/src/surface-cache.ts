@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
-import { CODEFORGE_DIR, CodeForgeError, ConfigError, type ParsedFileResult } from '@codeforge/shared';
+import { CODEFORGE_DIR, CodeForgeError, ConfigError, type ParsedFileResult } from '@omneaxa/shared';
 
 export class ScanInterruptedError extends CodeForgeError {
   public readonly completedCount: number;

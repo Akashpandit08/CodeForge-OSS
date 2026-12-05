@@ -1,7 +1,7 @@
 import path from 'node:path';
-import { analyzeProject, generateMcpProject } from '@codeforge/core';
-import { buildToolBlueprints } from '@codeforge/mcp-generator';
-import { CodeForgeError } from '@codeforge/shared';
+import { analyzeProject, generateMcpProject } from '@omneaxa/core';
+import { buildToolBlueprints } from '@omneaxa/mcp-generator';
+import { CodeForgeError } from '@omneaxa/shared';
 import { createTempProject } from '../fixtures.js';
 import { resolveTestEngineConfig } from '../test-config.js';
 import { TestOrchestrator } from '../test-orchestrator.js';

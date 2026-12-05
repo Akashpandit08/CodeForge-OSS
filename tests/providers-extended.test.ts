@@ -7,7 +7,7 @@ import {
   isLocalBaseUrl,
   listAIProviderStatuses,
   resolveProviderBaseUrl,
-} from '@codeforge/ai-engine';
+} from '@omneaxa/ai-engine';
 
 describe('Extended AI providers and local security policy', () => {
   it('lists all 10 supported providers with default models and local status', () => {

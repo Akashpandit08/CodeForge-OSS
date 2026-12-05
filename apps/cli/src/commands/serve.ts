@@ -10,8 +10,8 @@ import {
   parseRuntimeMode,
   redactRuntimeText,
   type RuntimeConfigInput,
-} from '@codeforge/runtime';
-import { ConfigError, createLogger, type Logger } from '@codeforge/shared';
+} from '@omneaxa/runtime';
+import { ConfigError, createLogger, type Logger } from '@omneaxa/shared';
 import { parseOutputFormat } from '../config/cli-options.js';
 import { printError, printWarning } from '../ui/formatter.js';
 

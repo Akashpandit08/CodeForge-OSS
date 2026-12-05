@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { CodeForgeError } from '@codeforge/shared';
+import { CodeForgeError } from '@omneaxa/shared';
 import {
   TestAdapterTypeSchema,
   TestCategorySchema,

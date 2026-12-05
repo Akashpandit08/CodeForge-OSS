@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { analyzeProject, scanProject } from '@codeforge/core';
-import { createTempProject } from '@codeforge/testing';
+import { analyzeProject, scanProject } from '@omneaxa/core';
+import { createTempProject } from '@omneaxa/testing';
 import {
   ToolBlueprintSchema,
   buildToolBlueprints,
   evaluateToolApproval,
   selectAdapterForFunction,
-} from '@codeforge/mcp-generator';
+} from '@omneaxa/mcp-generator';
 
 describe('Phase 4 – Milestone 1: MCP Generator Core & Tool Blueprint Planner', () => {
   it('builds deterministic blueprints from a manifest with Phase 3 AI analysis and preserves manifest immutability', async () => {

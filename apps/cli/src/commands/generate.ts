@@ -2,15 +2,15 @@ import { randomUUID } from 'node:crypto';
 import readline from 'node:readline/promises';
 import { stdin as input, stdout as output } from 'node:process';
 import type { Command } from 'commander';
-import { AIProviderNameSchema, redactSecret, type AIProviderName } from '@codeforge/ai-engine';
+import { AIProviderNameSchema, redactSecret, type AIProviderName } from '@omneaxa/ai-engine';
 import {
   analyzeProject,
   generateMcpProject,
   planGenerationFromManifest,
   type GenerationCandidatePreview,
   type GenerationSelectionMode,
-} from '@codeforge/core';
-import { ConfigError, appendLedgerEntry } from '@codeforge/shared';
+} from '@omneaxa/core';
+import { ConfigError, appendLedgerEntry } from '@omneaxa/shared';
 import { parseOutputFormat } from '../config/cli-options.js';
 import {
   createProgressReporter,

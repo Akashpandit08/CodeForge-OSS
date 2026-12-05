@@ -1,4 +1,4 @@
-import type { Logger } from '@codeforge/shared';
+import type { Logger } from '@omneaxa/shared';
 import {
   HostedCredentialResolver,
   type HostedTokenProvider,

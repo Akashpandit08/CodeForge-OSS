@@ -1,6 +1,6 @@
 import path from 'node:path';
-import type { ParsedFileResult, SupportedLanguage } from '@codeforge/shared';
-import { normalizePath } from '@codeforge/shared';
+import type { ParsedFileResult, SupportedLanguage } from '@omneaxa/shared';
+import { normalizePath } from '@omneaxa/shared';
 import type {
   CircularDependency,
   DependencyAnalysis,

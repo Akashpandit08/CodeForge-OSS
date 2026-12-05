@@ -1,6 +1,6 @@
 import path from 'node:path';
-import { generateMcpProject } from '@codeforge/core';
-import type { ToolBlueprint } from '@codeforge/mcp-generator';
+import { generateMcpProject } from '@omneaxa/core';
+import type { ToolBlueprint } from '@omneaxa/mcp-generator';
 import { registerAdapterTests } from '../adapter/adapter-test-generator.js';
 import {
   blueprintsToSchemaTargets,

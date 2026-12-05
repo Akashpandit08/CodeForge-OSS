@@ -3,8 +3,8 @@ import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { describe, expect, it } from 'vitest';
-import { validateManifest } from '@codeforge/manifest';
-import { createTempProject } from '@codeforge/testing';
+import { validateManifest } from '@omneaxa/manifest';
+import { createTempProject } from '@omneaxa/testing';
 
 const execFileAsync = promisify(execFile);
 const CLI_BIN = path.resolve('apps/cli/dist/index.js');

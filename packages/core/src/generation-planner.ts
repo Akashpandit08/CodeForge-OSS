@@ -1,6 +1,6 @@
-import { ConfigError } from '@codeforge/shared';
-import type { ProjectManifest } from '@codeforge/manifest';
-import { buildToolBlueprints, type ToolBlueprint } from '@codeforge/mcp-generator';
+import { ConfigError } from '@omneaxa/shared';
+import type { ProjectManifest } from '@omneaxa/manifest';
+import { buildToolBlueprints, type ToolBlueprint } from '@omneaxa/mcp-generator';
 
 export type GenerationSelectionMode =
   | 'default'

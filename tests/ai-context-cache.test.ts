@@ -10,9 +10,9 @@ import {
   frameUntrustedPrompt,
   hashSourceContent,
   sanitizeUntrustedText,
-} from '@codeforge/ai-engine';
-import { scanProject } from '@codeforge/core';
-import { createTempProject } from '@codeforge/testing';
+} from '@omneaxa/ai-engine';
+import { scanProject } from '@omneaxa/core';
+import { createTempProject } from '@omneaxa/testing';
 
 describe('Phase 3 – Milestone 2: Context, Sanitization & Cache', () => {
   it('builds bounded contexts from TypeScript and Python projects while preserving Phase 2 immutability', async () => {

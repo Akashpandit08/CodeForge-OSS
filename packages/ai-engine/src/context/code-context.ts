@@ -1,6 +1,6 @@
 import { z } from 'zod';
-import type { ParameterInfo, SupportedLanguage } from '@codeforge/shared';
-import type { RiskLevel } from '@codeforge/intelligence';
+import type { ParameterInfo, SupportedLanguage } from '@omneaxa/shared';
+import type { RiskLevel } from '@omneaxa/intelligence';
 import { PromptSanitizerOptionsSchema } from '../security/prompt-sanitizer.js';
 import { SecurityPolicyConfigSchema } from '../security/security-policy.js';
 

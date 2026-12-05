@@ -1,4 +1,4 @@
-import { createLogger, type Logger } from '@codeforge/shared';
+import { createLogger, type Logger } from '@omneaxa/shared';
 import type { TestCategory, TestExecutionContext } from './types.js';
 
 const SECRET_PATTERNS = [

@@ -1,11 +1,11 @@
 import type { Command } from 'commander';
-import { ConfigError } from '@codeforge/shared';
+import { ConfigError } from '@omneaxa/shared';
 import {
   E2ETestOrchestrator,
   TestSeveritySchema,
   formatE2EReportText,
   type TestSeverity,
-} from '@codeforge/testing';
+} from '@omneaxa/testing';
 import { parseOutputFormat } from '../config/cli-options.js';
 import { printError, printSuccess } from '../ui/formatter.js';
 

@@ -1,5 +1,5 @@
 import type { Command } from 'commander';
-import { getProjectInfo } from '@codeforge/core';
+import { getProjectInfo } from '@omneaxa/core';
 import { parseOutputFormat } from '../config/cli-options.js';
 import { formatProjectInfo, printError } from '../ui/formatter.js';
 

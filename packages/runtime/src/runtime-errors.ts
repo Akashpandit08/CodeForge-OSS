@@ -1,4 +1,4 @@
-import { CodeForgeError } from '@codeforge/shared';
+import { CodeForgeError } from '@omneaxa/shared';
 
 export class RuntimeError extends CodeForgeError {
   constructor(message: string, code = 'RUNTIME_ERROR', cause?: unknown) {

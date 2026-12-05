@@ -1,11 +1,11 @@
 import { z } from 'zod';
-import { SupportedLanguageSchema } from '@codeforge/shared';
-import { FrameworkIdSchema, HttpMethodSchema } from '@codeforge/manifest';
+import { SupportedLanguageSchema } from '@omneaxa/shared';
+import { FrameworkIdSchema, HttpMethodSchema } from '@omneaxa/manifest';
 import {
   EvidenceReferenceSchema,
   JsonSchemaNodeSchema,
   ToolNameSchema,
-} from '@codeforge/ai-engine';
+} from '@omneaxa/ai-engine';
 
 export const BLUEPRINT_VERSION = '1.0' as const;
 

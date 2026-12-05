@@ -7,13 +7,13 @@ import {
   OpenAIProvider,
   resolveStageModelConfig,
   validateProviderCredentials,
-} from '@codeforge/ai-engine';
-import { ProjectScanner } from '@codeforge/scanner';
+} from '@omneaxa/ai-engine';
+import { ProjectScanner } from '@omneaxa/scanner';
 import {
   appendLedgerEntry,
   readLedgerEntries,
   resolveEffectiveAIConfig,
-} from '@codeforge/shared';
+} from '@omneaxa/shared';
 import { loadDotEnv } from '../apps/cli/src/config/env-loader.js';
 
 const tempDirs: string[] = [];

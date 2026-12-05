@@ -1,6 +1,6 @@
 # CodeForge Phase 4 – MCP Generator
 
-`@codeforge/mcp-generator` converts validated Phase 1–3 manifests into deterministic, security-gated MCP `ToolBlueprint` specifications and (in subsequent milestones) runnable MCP server projects.
+`@omneaxa/mcp-generator` converts validated Phase 1–3 manifests into deterministic, security-gated MCP `ToolBlueprint` specifications and (in subsequent milestones) runnable MCP server projects.
 
 ## Milestone 1: Core & Tool Blueprint Planner
 

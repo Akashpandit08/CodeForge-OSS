@@ -1,6 +1,6 @@
 import { z } from 'zod';
-import { isSensitiveFile } from '@codeforge/shared';
-import type { RiskLevel, ToolCandidateAnalysis } from '@codeforge/intelligence';
+import { isSensitiveFile } from '@omneaxa/shared';
+import type { RiskLevel, ToolCandidateAnalysis } from '@omneaxa/intelligence';
 import type { AIProviderName } from '../types.js';
 import { AIProviderError } from '../providers/provider.interface.js';
 import { isLocalBaseUrl, resolveProviderBaseUrl } from '../providers/provider.registry.js';

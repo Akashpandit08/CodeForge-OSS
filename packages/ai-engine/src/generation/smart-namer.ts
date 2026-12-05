@@ -1,6 +1,6 @@
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
-import { isPathInsideRoot } from '@codeforge/shared';
+import { isPathInsideRoot } from '@omneaxa/shared';
 import { z } from 'zod';
 import { redactSecret, type AIProvider } from '../providers/provider.interface.js';
 import { frameUntrustedPrompt, sanitizeUntrustedText } from '../security/prompt-sanitizer.js';

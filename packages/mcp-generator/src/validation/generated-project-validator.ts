@@ -1,7 +1,7 @@
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import Ajv2020 from 'ajv/dist/2020.js';
-import { ToolNameSchema } from '@codeforge/ai-engine';
+import { ToolNameSchema } from '@omneaxa/ai-engine';
 import type { GeneratedMcpProject } from '../emitters/emitter-types.js';
 
 const REQUIRED_FILES = [
